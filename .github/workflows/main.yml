@@ -31,7 +31,10 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Build EduPulse SA
+      - name: Apply Eduhub SA branding
+        run: node apply-eduhub-branding.mjs
+
+      - name: Build Eduhub SA
         run: npm run build
 
       - name: Configure GitHub Pages
